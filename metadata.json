@@ -1,0 +1,6 @@
+{
+  "name": "구구단 게임기",
+  "description": "어린이와 학생들을 위한 아기자기하고 재미있는 구구단 학습 및 타임어택 게임기입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
